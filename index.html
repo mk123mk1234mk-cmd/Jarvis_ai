@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#06111f">
+  <title>JARVIS AI</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="orb">J</div>
+      <div><h1>JARVIS</h1><p>PERSONAL AI ASSISTANT</p></div>
+      <span class="online">● ONLINE</span>
+    </header>
+    <section class="hero">
+      <div class="core"><div class="core-inner">JARVIS</div></div>
+      <h2>Good day!</h2>
+      <p class="sub">Your assistant is ready.</p>
+    </section>
+    <section class="chat" id="chat" aria-live="polite">
+      <div class="bubble bot">Hello! मैं JARVIS हूँ। मुझसे हिंदी या English में बात करो।</div>
+    </section>
+    <section class="controls">
+      <div class="inputrow">
+        <input id="prompt" type="text" placeholder="Type your message..." autocomplete="off">
+        <button id="send" aria-label="Send">➤</button>
+      </div>
+      <div class="actions">
+        <button id="mic" class="mic">🎙️ बोलकर पूछें / Speak</button>
+        <button id="speak" class="secondary">🔊 आवाज़ चालू</button>
+      </div>
+      <p id="status" class="status">Voice works where your browser supports speech recognition.</p>
+    </section>
+    <footer>JARVIS AI · Starter interface</footer>
+  </main>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+    }
+  </script>
+</body>
+</html>

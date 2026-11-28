@@ -1,0 +1,10 @@
+{
+  "name": "JARVIS AI Assistant",
+  "short_name": "JARVIS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#06111f",
+  "theme_color": "#06111f",
+  "description": "Hindi and English personal AI assistant starter app",
+  "icons": []
+}
